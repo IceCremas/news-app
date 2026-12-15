@@ -8,7 +8,6 @@ async function runQueries() {
     console.log('\n=== 1. Все статьи (findAll) ===');
     const allArticles = await Article.findAll();
     allArticles.forEach((a) => console.log(`#${a.id} ${a.title} (${a.author})`));
-d
     console.log('\n=== 2. Статья по id (findByPk) ===');
     const one = await Article.findByPk(1);
     console.log(one ? `#${one.id} ${one.title}` : 'Не найдено');
